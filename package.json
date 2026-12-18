@@ -1,0 +1,39 @@
+{
+  "name": "vpscosts-mcp",
+  "version": "0.1.0",
+  "description": "Read-only, zero-dependency MCP server for verified VPS pricing, renewal-hike audits, and provider comparisons from VPSCosts.",
+  "homepage": "https://vpscosts.com",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "vps",
+    "cloud-pricing",
+    "vpscosts",
+    "server-pricing"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "bin": {
+    "vpscosts-mcp": "./bin/vpscosts-mcp.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zerator01/vpscosts-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zerator01/vpscosts-mcp/issues"
+  }
+}
