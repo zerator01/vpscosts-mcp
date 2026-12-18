@@ -53,7 +53,9 @@ All sizes and prices are numeric (USD per month); flags are booleans; `limit` is
 
 ## Try Online on Glama
 
-Browse tools, check server health/quality scores, or test the server online before installing via the [Glama MCP Server Directory](https://glama.ai/mcp/servers) and [Glama MCP Inspector](https://glama.ai/mcp/inspector).
+[![zerator01/vpscosts-mcp MCP server](https://glama.ai/mcp/servers/zerator01/vpscosts-mcp/badges/score.svg)](https://glama.ai/mcp/servers/zerator01/vpscosts-mcp)
+
+View the [vpscosts-mcp listing on Glama](https://glama.ai/mcp/servers/zerator01/vpscosts-mcp) to browse tools, check quality scores, or test the server online before installing with [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## Attribution & License
 
