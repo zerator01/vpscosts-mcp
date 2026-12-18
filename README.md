@@ -51,6 +51,10 @@ All sizes and prices are numeric (USD per month); flags are booleans; `limit` is
 - **Global VPS Datacenter Ping Test**: [https://vpscosts.com/tools/ping-test/](https://vpscosts.com/tools/ping-test/)
 - **Research**: [VPS Renewal Price Traps & Hidden IPv4 Study](https://vpscosts.com/research/vps-renewal-price-traps/)
 
+## Try Online on Glama
+
+Browse tools, check server health/quality scores, or test the server online before installing via the [Glama MCP Server Directory](https://glama.ai/mcp/servers) and [Glama MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## Attribution & License
 
 Catalog base data: [StackRates](https://stackrates.ai/data/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). VPSCosts filters to in-stock VPS plans, normalizes contract terms, supplements provider metadata and overrides, and independently verifies core provider prices (original snapshot: `2026-11-22`). Every tool response preserves full source and attribution metadata.
